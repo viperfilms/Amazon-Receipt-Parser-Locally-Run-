@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-bg: #E4E3E0;
+  --color-ink: #141414;
+  --color-border: #141414;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+  }
+}
+
+@layer components {
+  .brutal-card {
+    @apply bg-white border-2 border-border shadow-[4px_4px_0px_0px_rgba(20,20,20,1)];
+  }
+  
+  .brutal-button {
+    @apply bg-white border-2 border-border px-4 py-2 font-mono text-sm uppercase tracking-wider transition-all hover:bg-ink hover:text-white active:translate-x-[2px] active:translate-y-[2px] active:shadow-none shadow-[2px_2px_0px_0px_rgba(20,20,20,1)];
+  }
+}

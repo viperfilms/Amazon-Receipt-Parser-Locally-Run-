@@ -1,0 +1,5 @@
+{
+  "name": "Amazon Receipt Tax Parser",
+  "description": "Automatically parse Amazon PDF receipts locally wihtout API's, pro-rate taxes, and export to spreadsheet for tax filing.",
+  "requestFramePermissions": []
+}
